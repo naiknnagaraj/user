@@ -1,0 +1,11 @@
+*{
+    div{
+        border: 2px solid red;
+    }
+}
+.main{
+    display:flex;
+    flex-direction: column;
+    height: 70vh;
+    max-width: 100%;
+}
